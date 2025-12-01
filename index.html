@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark">
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css" />
+    <title>Portfolio | Wandana</title>
+  </head>
+  <body>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+      <i class="ri-sun-line sun-icon"></i>
+      <i class="ri-moon-line moon-icon"></i>
+    </button>
+
+    <nav>      
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#service">Service</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#more">More</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HOME SECTION - Full Screen -->
+    <section class="header-section" id="home">
+      <div class="section__container header__container">
+        <div class="header__image">
+          <img src="assets/profile.jpg" alt="header" />
+        </div>
+        <div class="header__content">
+          <div>
+            <h1>Wandana Gunasekara</h1>
+          </div>
+          <p class="section__description">
+            First-Year Computer Engineering Student at KDU 
+          </p>       
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION - Full Screen -->
+    <section class="about-section" id="about">
+      <div class="section__container about__container">
+        <div class="about__image">
+          <img src="assets/bg.png" alt="bg" class="about__bg-1" />
+          <img src="assets/bg.png" alt="bg" class="about__bg-2" />
+          <img src="assets/profile.jpg" alt="about" class="about__img" />
+        </div>
+        <div class="about__content">
+          <h2 class="section__header">Bit About Me</h2>
+          <p class="section__description">
+            I'm a first-year undergraduate at KDU pursuing Computer Engineering. I am currently building a foundation in programming, digital logic, and computer systems. I am also exploring how AI can be embedded into real-world hardware to build smart, responsive technologies.
+          </p>
+          <div class="about__btn">
+            <a href="#contact" class="btn"><b>Let's Connect</b></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION - Full Screen -->
+    <section class="service-section" id="service">
+      <div class="section__container service__container">
+        <h2 class="section__header">My Best Services</h2>
+        <div class="service__grid">
+          <!-- Python Automation -->
+          <div class="service__card">
+            <div class="service__icon">
+              <i class="ri-robot-line"></i>
+            </div>
+            <h4>Python Automation</h4>
+            <p>
+              I write small programs to do boring computer tasks for you automatically, like organizing files or getting data from websites.
+            </p>
+          </div>
+          
+          <!-- C/C++ Programming -->
+          <div class="service__card">
+            <div class="service__icon">
+              <i class="ri-code-s-slash-line"></i>
+            </div>
+            <h4>C/C++ Programming</h4>
+            <p>
+              I can build simple programs and solve problems using the C and C++ languages, which are the foundation of computer engineering.
+            </p>
+          </div>
+          
+          <!-- Website Building -->
+          <div class="service__card">
+            <div class="service__icon">
+              <i class="ri-global-line"></i>
+            </div>
+            <h4>Simple Website Building</h4>
+            <p>
+              I create clean and good-looking basic websites for you, perfect for a personal page or a small project.
+            </p>
+          </div>
+          
+          <!-- Arduino Projects -->
+          <div class="service__card">
+            <div class="service__icon">
+              <i class="ri-cpu-line"></i>
+            </div>
+            <h4>Arduino Projects</h4>
+            <p>
+              I can make small electronics projects with lights, sensors, and motors, controlled by a simple microcontroller.
+            </p>
+          </div>
+          
+          <!-- Programming Tutoring -->
+          <div class="service__card">
+            <div class="service__icon">
+              <i class="ri-graduation-cap-line"></i>
+            </div>
+            <h4>Programming Tutoring</h4>
+            <p>
+              I can help you understand the basics of coding (like Python or C) for your school projects and assignments.
+            </p>
+          </div>
+          
+          <!-- Project Documentation -->
+          <div class="service__card">
+            <div class="service__icon">
+              <i class="ri-file-text-line"></i>
+            </div>
+            <h4>Project Documentation</h4>
+            <p>
+              I can write clear and simple instructions or reports for your technical projects so anyone can understand them.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION - Full Screen -->
+    <section class="skills-section" id="skills">
+      <div class="section__container">
+        <h2 class="section__header">Skills and Learning</h2>
+        <div class="skills-grid">
+
+          <!-- Programming -->
+          <div class="skill-category">
+            <h3><i class="fas fa-code"></i> Programming</h3>
+            <ul class="skill-list">
+              <li><span>Python</span><div class="skill-level"><div class="skill-level-bar" style="width: 90%"></div></div></li>
+              <li><span>C/C++</span><div class="skill-level"><div class="skill-level-bar" style="width: 85%"></div></div></li>
+              <li><span>Java</span><div class="skill-level"><div class="skill-level-bar" style="width: 80%"></div></div></li>
+              <li><span>HTML/CSS/JS</span><div class="skill-level"><div class="skill-level-bar" style="width: 90%"></div></div></li>
+            </ul>
+          </div>
+
+          <!-- Technical -->
+          <div class="skill-category">
+            <h3><i class="fas fa-microchip"></i> Technical Skills</h3>
+            <ul class="skill-list">
+              <li><span>OOP</span><div class="skill-level"><div class="skill-level-bar" style="width: 55%"></div></div></li>
+              <li><span>SDLC</span><div class="skill-level"><div class="skill-level-bar" style="width: 90%"></div></div></li>
+              <li><span>Computer Networks</span><div class="skill-level"><div class="skill-level-bar" style="width: 50%"></div></div></li>
+              <li><span>Oscilloscopes & Logic Analyzers</span><div class="skill-level"><div class="skill-level-bar" style="width: 80%"></div></div></li>
+            </ul>
+          </div>
+
+          <!-- Learning -->
+          <div class="skill-category">
+            <h3><i class="fas fa-graduation-cap"></i> Currently Learning</h3>
+            <ul class="skill-list">
+              <li>Machine Learning</li>
+              <li>Network Programming</li>
+              <li>PCB Design</li>
+              <li>Computer Architecture</li>
+              <li>Deep Learning with Python</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MORE SECTION - Full Screen -->
+    <section class="more-section" id="more">
+      <div class="more__container">
+        <div class="more__content">
+          <h2 class="more__header">More About Me</h2>
+          <p class="more__description">
+            I enjoy learning about new technologies, building small projects, and exploring AI, robotics, and embedded systems.
+          </p>
+          
+          <div class="more__grid">
+            <!-- Interests Card -->
+            <div class="more__card">
+              <div class="more__card-icon">
+                <i class="fas fa-heart"></i>
+              </div>
+              <h3>Interests</h3>
+              <p>AI robotics, hardware interfacing, sensors, IoT, and automation.</p>
+            </div>
+            
+            <!-- Strengths Card -->
+            <div class="more__card">
+              <div class="more__card-icon">
+                <i class="fas fa-star"></i>
+              </div>
+              <h3>Strengths</h3>
+              <p>Quick learner, problem solver, creative thinker, and highly motivated.</p>
+            </div>
+            
+            <!-- Hobbies Card -->
+            <div class="more__card">
+              <div class="more__card-icon">
+                <i class="fas fa-puzzle-piece"></i>
+              </div>
+              <h3>Hobbies</h3>
+              <p>Electronics DIY, tech blogging, learning new tools, and reading about innovations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION - Full Screen -->
+    <section class="contact-section" id="contact">
+      <div class="section__container">
+        <div class="contact-content">
+          <h2 class="contact-title">Let's Connect!</h2>
+          <p class="contact-description">
+            Feel free to reach out about opportunities or collaborations.
+          </p>
+          <a href="mailto:wandanayrg@gmail.com" class="contact-email">
+            wandanayrg@gmail.com
+          </a>
+          <span class="contact-phone">+94 763 666 252</span>
+          
+          <!-- Social Media Section -->
+          <div class="social-media">
+            <h3 class="social-title">Follow me on</h3>
+            <div class="social-icons">
+              <a href="https://www.linkedin.com/in/wandanayrg/" class="social-link linkedin" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/wandanayr" class="social-link github" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://web.facebook.com/wandanayrg" class="social-link facebook" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://x.com/wandanayrg" class="social-link twitter" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://www.instagram.com/wandanayrg/" class="social-link instagram" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="footer-copyright">
+          © 2025 Wandana Gunasekara. Built with passion.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
+
